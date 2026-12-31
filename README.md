@@ -1,6 +1,6 @@
 # YZP105 – Akıllı Kampüs Rehberi
 
-- **Ad Soyad:** ADINI SOYADINI YAZ
+- **Ad Soyad:** Tuba Arıkan
 - **Ders:** RYP – Yapay Zekaya Giriş
 - **Öğrenci grubu:** Çift
 - **Hedef:** Kütüphane (K)
